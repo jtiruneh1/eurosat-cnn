@@ -45,7 +45,4 @@ Add your numbers from `outputs/test_report.txt` after full training.
 - The images are from Europe. Performance over Ethiopian landscapes is untested.
 - Only RGB bands are used.
 
-## Citation
-Helber, P., Bischke, B., Dengel, A., and Borth, D. (2019). EuroSAT: A novel
-dataset and deep learning benchmark for land use and land cover classification.
-IEEE JSTARS, 12(7), 2217-2226.
+ 
