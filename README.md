@@ -37,7 +37,31 @@ demo and not as a measure of accuracy.
 - AdamW with a one-cycle learning rate schedule
 
 ## Results
-Add your numbers from `outputs/test_report.txt` after full training.
+Evaluated on the held-out test set (4,050 images) after 30 epochs.
+
+| Metric | Value |
+|---|---|
+| Test accuracy | 98.15% |
+| Macro F1 | 0.9806 |
+| Cohen's kappa | 0.9794 |
+| Best validation accuracy | 98.20% |
+
+| Class | Precision | Recall | F1 | Support |
+|---|---|---|---|---|
+| AnnualCrop | 0.9544 | 0.9778 | 0.9660 | 450 |
+| Forest | 0.9934 | 0.9978 | 0.9956 | 450 |
+| HerbaceousVegetation | 0.9736 | 0.9822 | 0.9779 | 450 |
+| Highway | 0.9736 | 0.9840 | 0.9788 | 375 |
+| Industrial | 0.9893 | 0.9840 | 0.9866 | 375 |
+| Pasture | 0.9666 | 0.9633 | 0.9649 | 300 |
+| PermanentCrop | 0.9755 | 0.9573 | 0.9664 | 375 |
+| Residential | 0.9956 | 0.9956 | 0.9956 | 450 |
+| River | 0.9918 | 0.9627 | 0.9770 | 375 |
+| SeaLake | 0.9978 | 0.9978 | 0.9978 | 450 |
+
+![Training curves](outputs/training_curves.png)
+
+![Confusion matrix](outputs/confusion_matrix.png)
 
 ## Limitations
 - The split is random, so neighbouring patches can fall in both train and test.
